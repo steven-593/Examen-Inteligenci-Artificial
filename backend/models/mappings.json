@@ -1,0 +1,42 @@
+{
+    "gender": {
+        "female": 0,
+        "male": 1,
+        "other": 2
+    },
+    "course": {
+        "b.com": 0,
+        "b.sc": 1,
+        "b.tech": 2,
+        "ba": 3,
+        "bba": 4,
+        "bca": 5,
+        "diploma": 6
+    },
+    "internet_access": {
+        "no": 0,
+        "yes": 1
+    },
+    "sleep_quality": {
+        "average": 0,
+        "good": 1,
+        "poor": 2
+    },
+    "study_method": {
+        "coaching": 0,
+        "group study": 1,
+        "mixed": 2,
+        "online videos": 3,
+        "self-study": 4
+    },
+    "facility_rating": {
+        "high": 0,
+        "low": 1,
+        "medium": 2
+    },
+    "exam_difficulty": {
+        "easy": 0,
+        "hard": 1,
+        "moderate": 2
+    }
+}

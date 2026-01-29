@@ -1,0 +1,65 @@
+# ==========================
+# 🐍 PYTHON & BACKEND
+# ==========================
+# Entornos virtuales
+venv/
+env/
+.env
+
+# Archivos compilados y caché
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Modelos de IA (Pesados, se generan con train_model.py)
+*.pkl
+*.joblib
+backend/models/*.pkl
+
+# Datos (Opcional: si no quieres subir el CSV)
+# backend/data/*.csv
+
+# Bases de datos locales
+*.sqlite3
+*.db
+
+# ==========================
+# 📱 FLUTTER & FRONTEND
+# ==========================
+# Archivos de construcción (Pesados)
+build/
+.dart_tool/
+
+# Dependencias y configuraciones generadas
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+
+# --- ANDROID (Configuraciones locales) ---
+android/local.properties
+android/.gradle
+android/key.properties
+android/app/build/
+
+# --- iOS (Configuraciones locales) ---
+ios/.generated_files/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Pods/
+
+# ==========================
+# 🐳 DOCKER
+# ==========================
+# Datos persistentes de la base de datos (¡Nunca subir esto!)
+postgres_data/
+
+# ==========================
+# 💻 IDE & SISTEMA
+# ==========================
+.idea/
+.vscode/
+*.iml
+.DS_Store

@@ -1,0 +1,35 @@
+name: app_flutter
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  # ✅ AQUÍ AGREGAMOS LA LIBRERÍA PARA GENERAR ICONOS
+  flutter_launcher_icons: ^0.13.1
+
+# Sección de Flutter
+flutter:
+  uses-material-design: true
+
+# ✅ CONFIGURACIÓN DEL ICONO
+# Esto le dice a Flutter dónde buscar tu imagen y cómo crear el icono
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/IconoExamen.png"
+  min_sdk_android: 21 
+  adaptive_icon_background: "#ffffff" 
+  adaptive_icon_foreground: "assets/icon/IconoExamen.png"
